@@ -1,0 +1,68 @@
+body{
+
+  background-color: #f564bd;
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.container{
+  width: 400px;
+  background-color: #fff0f6;
+  padding: 50px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+  border: 3px solid #f30578;
+  text-align: center;
+}
+h2{
+  color: #f30578;
+  font-size: 28px;
+  text-transform: uppercase;
+  margin-bottom: 35px;
+
+}
+.love-calculator{
+  margin-top: 20px;
+}
+label{
+  display: block;
+  margin-top: 10px;
+  margin-bottom: 1px;
+  color: #b10156;
+  font-weight: 600;
+}
+input[type="text"]{
+  width: 90%;
+  padding: 10px;
+  margin-top: 10px;
+  color: #f30578;
+  font-style: italic;
+  text-transform: uppercase;
+  font-weight: 600;
+}
+
+button{
+  color: white;
+  background-color: #b10156;
+  border: none;
+  padding: 12px 25px;
+  margin-top: 15px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 15px;
+}
+#result{
+  margin-top: 15px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #b10156;
+  font-style: italic;
+  text-transform: capitalize;
+}
